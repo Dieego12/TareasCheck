@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istea-Task</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <h1 id="Titulo"> Istea-Task </h1>
+    <!-- Botón de menú hamburguesa -->
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+    <!-- Menú desplegable lateral -->
+    <nav id="sideMenu" class="side-menu">
+        <button onclick="openModal('newTaskModal')">Crear Nueva Tarea</button>
+        <button onclick="openModal('settingsModal')">Configuración</button>
+    </nav>
+
+    <!-- Contenedor de Tareas -->
+    <div id="task-container"></div>
+
+    <!-- Modal para Crear Nueva Tarea -->
+    <div id="newTaskModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeModal('newTaskModal')" class="close">&times;</span>
+            <a><h2><i class="fas fa-tasks"></i> Crear Nueva Tarea </h2></a>
+            <form id="newTaskForm">
+                <input type="text" id="taskTitle" placeholder="Título de la tarea" required>
+                <textarea id="taskDescription" placeholder="Descripción de la tarea" required></textarea>
+                <button type="submit">Guardar</button>
+            </form>
+        </div>
+    </div>
+   
+    <div id="changeStatusModal" class="modal">
+        <div class="modal-content">
+            <span onclick="closeModal('changeStatusModal')" class="close">&times;</span>
+            <h2>Cambiar Estado de la Tarea</h2>
+            <form id="changeStatusForm">
+                <label for="taskState">Estado de la tarea:</label>
+                <select id="taskState" required>
+                    <option value="por-hacer">Por hacer</option>
+                    <option value="en-progreso">En progreso</option>
+                    <option value="finalizado">Finalizado</option>
+                </select>
+                <button type="submit">Guardar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal de Configuración -->
+<div id="settingsModal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal('settingsModal')" class="close">&times;</span>
+        <h2>Configuración de Audio</h2>
+        <form id="audioConfigForm">
+            <label for="voiceSelect">Selecciona el idioma:</label>
+            <select id="voiceSelect"></select>
+
+            <label for="speedRange">Velocidad de reproducción:</label>
+            <input 
+                type="range" 
+                id="speedRange" 
+                min="-0.9" 
+                max="1.2" 
+                step="0.1" 
+                value="1"
+            >
+            <p>Velocidad seleccionada: <span id="speedValue">1</span></p>
+
+            <button type="button" onclick="saveAudioConfig()">Guardar Configuración</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
+

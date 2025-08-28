@@ -1,0 +1,268 @@
+@media screen and (max-width: 768px) {
+    .select-container {
+        max-width: 100%; 
+    }
+    select {
+        font-size: 14px; 
+    }
+}
+
+body {
+    background-color: #f4f4f9;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    margin-top: 70px;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+#Titulo{
+    position: fixed;  
+    top: -28px;           
+    left: 50%;        
+    transform: translateX(-50%);
+    font-size: 36px;  
+    color: #333;      
+    background-color: #fff; 
+    padding: 20px;    
+    z-index: 999;    
+    width: 100%;      
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#task-container {
+    margin-left: 260px;
+    padding: 30px;
+    width: 80%;
+    margin: 20px;
+}
+
+
+.task-card h3 {
+    margin: 0;
+}
+
+.task-card button {
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.task-card button:hover {
+    background-color: #45a049;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #b32259;
+}
+
+
+.menu-icon {
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1000;
+    color: #333;
+}
+
+
+.side-menu {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #333;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+
+.side-menu button {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    background: none;
+    border: none;
+    text-align: left;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.side-menu button:hover {
+    background-color: #575757;
+}
+
+.side-menu.open {
+    width: 250px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.modal-header {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#newTaskForm button {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#newTaskForm button:hover {
+    background-color: #45a049;
+}
+
+
+.task-card {
+    position: relative; 
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #fff;
+    transition: box-shadow 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.task-card:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.task-card.completed {
+    background-color: #e0e0e0; 
+    color: #444; 
+    border-left: 5px solid #610ebe; 
+    opacity: 0.8; 
+    font-style: italic; 
+}
+
+.task-card.playing {
+    background-color: #d1f0d1; 
+    border: 2px solid #4caf50; 
+    opacity: 1;
+    transition: background-color 0.3s, border 0.3s;
+}
+
+
+.play-btn {
+    background: none;
+    border: none;
+    color: #4caf50; 
+    font-size: 18px;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 0;
+    transition: transform 0.2s ease-in-out, color 0.3s;
+}
+
+.play-btn:hover {
+    color: #388e3c; 
+    transform: scale(1.2); 
+}
+
+
+.play-btn i {
+    pointer-events: none; 
+}
+.finalized {
+    background-color: #f0f0f0;
+    color: #999;
+    text-decoration: line-through;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin: 10px 0;
+}
+
+select, input[type="range"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+}
+
+.select-container {
+    width: 100%; 
+    max-width: 300px; 
+    margin: 0 auto; 
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px; 
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: #333;
+    appearance: none;
+}
+
+
+select:focus {
+    border-color: #007BFF; 
+    outline: none;
+}
+
